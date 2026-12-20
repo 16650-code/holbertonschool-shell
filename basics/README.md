@@ -2,3 +2,9 @@
 
 ## 0-current_working_directory
 Prints the absolute path of the current working directory using pwd.
+
+## 1-listit
+Lists the contents of the current directory using ls.
+
+## 2-bring_me_home
+Changes the working directory to the user's home directory using cd. Run it with source so the change stays in your shell.
