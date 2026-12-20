@@ -12,3 +12,6 @@ Changes the working directory to the user's home directory using cd. Run it with
 ## 3-listfiles
 Lists the contents of the current directory in a long format using ls -l.
 
+## 4-listmorefiles
+Lists the contents of the current directory in a long format, including hidden files, using ls -la.
+
