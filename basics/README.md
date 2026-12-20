@@ -8,3 +8,7 @@ Lists the contents of the current directory using ls.
 
 ## 2-bring_me_home
 Changes the working directory to the user's home directory using cd. Run it with source so the change stays in your shell.
+
+## 3-listfiles
+Lists the contents of the current directory in a long format using ls -l.
+
