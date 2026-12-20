@@ -15,3 +15,5 @@ Lists the contents of the current directory in a long format using ls -l.
 ## 4-listmorefiles
 Lists the contents of the current directory in a long format, including hidden files, using ls -la.
 
+## 5-listfilesdigitonly
+Lists the contents of the current directory in a long format, including hidden files, with numeric user and group IDs using ls -lan.
