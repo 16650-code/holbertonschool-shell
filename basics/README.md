@@ -17,3 +17,6 @@ Lists the contents of the current directory in a long format, including hidden f
 
 ## 5-listfilesdigitonly
 Lists the contents of the current directory in a long format, including hidden files, with numeric user and group IDs using ls -lan.
+
+## 6-firstdirectory
+Creates a directory named my_first_directory in /tmp using mkdir.
