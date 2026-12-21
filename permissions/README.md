@@ -12,3 +12,4 @@ Switches the current user to the user betty using su betty.
 7-everybody: adds execute permission to owner, group and others on hello
 8-James_Bond: gives all permissions to others only on hello
 9-John_Doe: sets the mode of hello to rwxr-x-wx
+10-mirror_permissions: sets the mode of hello to be the same as olleh
