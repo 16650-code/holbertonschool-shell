@@ -15,3 +15,4 @@ Switches the current user to the user betty using su betty.
 10-mirror_permissions: sets the mode of hello to be the same as olleh
 11-directories_permissions: adds execute permission to all subdirectories for everyone
 12-directory_permissions: creates the directory my_dir with permissions 751
+13-change_group: changes the group owner of the file hello to school
