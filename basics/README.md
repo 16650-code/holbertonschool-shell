@@ -29,3 +29,6 @@ Deletes the file betty from /tmp/my_first_directory using rm.
 
 ## 9-firstdirdeletion
 Deletes the directory my_first_directory from /tmp using rmdir.
+
+## 10-back
+Changes the working directory to the previous one using cd -. Run it with source so the change stays in your shell.
