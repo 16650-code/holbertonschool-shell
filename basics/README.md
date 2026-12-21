@@ -20,3 +20,6 @@ Lists the contents of the current directory in a long format, including hidden f
 
 ## 6-firstdirectory
 Creates a directory named my_first_directory in /tmp using mkdir.
+
+## 7-movethatfile
+Moves the file betty from /tmp to /tmp/my_first_directory using mv.
