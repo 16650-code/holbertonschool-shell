@@ -1,4 +1,3 @@
-## 11-lists
 # Basics
 
 ## 0-current_working_directory
@@ -36,3 +35,6 @@ Changes the working directory to the previous one using cd -. Run it with source
 
 ## 11-lists
 Lists all files, including hidden ones, in long format for the current directory, the parent directory, and /boot, in that order, using ls -la . .. /boot.
+
+## 12-file_type
+Prints the type of the file /tmp/iamafile using file.
