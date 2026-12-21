@@ -13,3 +13,4 @@ Switches the current user to the user betty using su betty.
 8-James_Bond: gives all permissions to others only on hello
 9-John_Doe: sets the mode of hello to rwxr-x-wx
 10-mirror_permissions: sets the mode of hello to be the same as olleh
+11-directories_permissions: adds execute permission to all subdirectories for everyone
