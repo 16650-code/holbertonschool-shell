@@ -1,3 +1,4 @@
+## 11-lists
 # Basics
 
 ## 0-current_working_directory
@@ -32,3 +33,6 @@ Deletes the directory my_first_directory from /tmp using rmdir.
 
 ## 10-back
 Changes the working directory to the previous one using cd -. Run it with source so the change stays in your shell.
+
+## 11-lists
+Lists all files, including hidden ones, in long format for the current directory, the parent directory, and /boot, in that order, using ls -la . .. /boot.
